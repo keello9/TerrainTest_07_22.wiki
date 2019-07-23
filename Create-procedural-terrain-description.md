@@ -74,7 +74,7 @@ Working pipeline:
        ![image](https://user-images.githubusercontent.com/50227522/61578964-05c42a80-ab31-11e9-9ab2-2194ec7a4b34.png)
          _Height of grass almost equals to player's head_
         
-     * Adding in main terrain shader
+     * Adding grass to main terrain shader
      
        ![image](https://user-images.githubusercontent.com/50227522/61579547-ffd24780-ab38-11e9-9556-1109b98d0982.png)
         _First version_
@@ -100,6 +100,7 @@ Working pipeline:
      ![image](https://user-images.githubusercontent.com/50227522/61579519-98b49300-ab38-11e9-9d20-ce4c38174dd3.png)
 
 3. Substance designer exported road/snow/ground+rock+vegetation shaders
+
      Road
 
      ![image](https://user-images.githubusercontent.com/50227522/61579596-ca7a2980-ab39-11e9-8c73-c13bb53b3129.png)
