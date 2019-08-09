@@ -222,3 +222,18 @@ Question:
 1.How to get the generated/final landscape map?(base map/normal map/etc..)
 
 2.Does it need to add heightmap into main terrain shader?
+
+-----------------------------------------------------------------------------------------------------------------------
+
+8-9
+igg 奥运给的建议
+故事背景-
+1.时间
+2.场景高度
+3.树的分布
+
+打光先打黑：
+skylight 天光
+sunlight 主光源-太阳
+大气雾
+高度雾 体积雾
